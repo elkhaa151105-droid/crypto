@@ -582,7 +582,7 @@ plaintext ──► SHA-256 ──► bandingkan ──► file_hash (DB)
 ## 📄 Lisensi
 
 Proyek ini dibuat untuk keperluan akademik — **Tugas Akhir Mata Kuliah Kriptografi**.  
-Program Studi Teknik Informatika · 2024/2025
+Program Studi Informatika · 2025/2026
 
 ---
 
